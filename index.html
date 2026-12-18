@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Yourself</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Find Yourself</h1>
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#test">Тест</a>
+            <a href="#professions">Профессии</a>
+        </nav>
+    </header>
+
+    <!-- главный блок -->
+    <section id="home" class="home">
+        <h2>Не знаешь кем стать?</h2>
+        <p>Пройди короткий тест и узнай какая профессия тебе подходит</p>
+        <button onclick="startTest()">Начать тест</button>
+    </section>
+
+    <!-- тест -->
+    <section id="test" class="test">
+        <h2>Тест</h2>
+        <div id="quiz-box">
+            <p id="question-number"></p>
+            <h3 id="question"></h3>
+            <div id="answers"></div>
+        </div>
+
+        <div id="result-box">
+            <h3>Тебе подходит:</h3>
+            <h2 id="result-title"></h2>
+            <p id="result-text"></p>
+            <p><b>Профессии:</b> <span id="result-jobs"></span></p>
+            <button onclick="restartTest()">Пройти заново</button>
+        </div>
+    </section>
+
+    <!-- список профессий -->
+    <section id="professions" class="professions">
+        <h2>Профессии</h2>
+        <input type="text" id="search" placeholder="Поиск профессии..." onkeyup="searchJob()">
+        <div id="job-list"></div>
+    </section>
+
+    <footer>
+        <p>Find Yourself 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

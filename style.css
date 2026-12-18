@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #333;
+}
+
+header {
+    background-color: #4a6cf7;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.home {
+    background-color: #e3e9ff;
+}
+
+.home h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+button {
+    background-color: #4a6cf7;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3451d1;
+}
+
+.test h2 {
+    margin-bottom: 20px;
+}
+
+#quiz-box, #result-box {
+    background-color: white;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#result-box {
+    display: none;
+}
+
+#question-number {
+    color: gray;
+    margin-bottom: 10px;
+}
+
+#question {
+    margin-bottom: 20px;
+}
+
+.answer-btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: #eef1ff;
+    color: #333;
+    border: 1px solid #4a6cf7;
+}
+
+.answer-btn:hover {
+    background-color: #4a6cf7;
+    color: white;
+}
+
+#result-title {
+    color: #4a6cf7;
+    margin: 10px 0;
+}
+
+#result-box p {
+    margin-bottom: 15px;
+}
+
+#search {
+    padding: 10px;
+    width: 300px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+#job-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.job-card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.job-card h3 {
+    color: #4a6cf7;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* для телефона */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 10px;
+    }
+
+    #search {
+        width: 100%;
+    }
+}
